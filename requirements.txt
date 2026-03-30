@@ -1,1 +1,9 @@
+transformers
+torch
+pandas
+scikit-learn
+fastapi
+uvicorn
 streamlit
+matplotlib
+altair==4.2.2
